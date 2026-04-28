@@ -1,0 +1,35 @@
+{
+  "/Users/dedunukarunarathne/Documents/integrator-alpha6-testing/HelloWorldService/src/test/wso2mi/HelloWorldTest.xml": {
+    "deploymentStatus": "PASSED",
+    "mediationStatus": "PASSED",
+    "currentTestCase": "HelloWorldAPI",
+    "testCases": [
+      {
+        "testCaseName": "HelloWorldAPI",
+        "mediationStatus": "PASSED",
+        "assertionStatus": "PASSED"
+      }
+    ],
+    "mediatorCoverage": {
+      "primaryArtifact": {
+        "artifactType": "API",
+        "artifactName": "HelloWorld",
+        "executedMediators": 2,
+        "totalMediators": 2,
+        "coveragePercentage": "100.00",
+        "mediatorDetails": [
+          {
+            "mediatorId": "api:HelloWorld/GET[/]/in/1.PayloadFactory",
+            "executed": true
+          },
+          {
+            "mediatorId": "api:HelloWorld/GET[/]/in/2.Respond",
+            "executed": true
+          }
+        ]
+      },
+      "supportingArtifacts": []
+    }
+  },
+  "Time elapsed (ms)": 4263
+}
